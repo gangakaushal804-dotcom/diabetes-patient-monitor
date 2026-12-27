@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.spec
+build/
+dist/
+*.db
+*.db-shm
+*.db-wal
+DiabetesPatientMonitor.exe
